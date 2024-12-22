@@ -25,5 +25,7 @@ This page gathers information about various sources used in this initiative.
 
 [Les noms propres et le nombre en kabiyè, par Tchaa Pali, in SudLangues (2015)](https://github.com/kabye-lang/wiki/files/12062967/4_BON_LA_-_PALI_Tchaa__Les_noms_propres_et_nombre_en_kabiyA_BON.pdf)
 
+[Cours kabiyè sur l’alphabet, par Kilim Pyabalo EGBARE](https://www.dropbox.com/scl/fi/0gzc7vpr5cvcc0mqecjxc/Alphabet-kabiy.pdf?rlkey=3oljhrnn2h8mt077tf7vg8aaw&e=2&dl=0)
+
 ## Related
 [Dictionnaire éwé - lexilogos.com](https://www.lexilogos.com/ewe_dictionnaire.htm)
